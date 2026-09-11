@@ -1,1 +1,1 @@
-# bongondamichael.github.io
+# bongondamichael.github.io/developer-insights
