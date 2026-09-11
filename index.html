@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Insights — Journal de bord</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">DEVELOPER<span>_</span>INSIGHTS</div>
+        <nav class="site-nav">
+            <ul class="nav-list">
+                <li><a class="nav-link" href="#manifeste">Manifeste</a></li>
+                <li><a class="nav-link" href="#chapitres">Chapitres</a></li>
+                <li><a class="nav-link" href="#logs">Logs</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="manifeste" class="content-section manifesto">
+            <span class="section-label">// Manifeste</span>
+            <h1 class="section-title">On ne code pas pour coder. <span>On construit pour que ça reste.</span></h1>
+            <div>
+                <ol class="manifesto-list">
+                    <li class="manifesto-item">On documente <strong>tout</strong>, même les échecs. Un bug réglé à 2h du matin vaut autant de place ici qu'un lancement réussi.</li>
+                    <li class="manifesto-item">On construit <strong>pour l'Afrique</strong>, pas pour impressionner qui que ce soit ailleurs.</li>
+                    <li class="manifesto-item">Le code est un écrit, pas une identité. On préfère <strong>bâtir</strong> que se spécialiser dans une seule case.</li>
+                    <li class="manifesto-item">Rien ne sort parfait d'ici. Tout sort <strong>honnête</strong>.</li>
+                    <li class="manifesto-item">Un projet abandonné n'est pas un échec fermé — c'est un log qui a nourri le suivant.</li>
+                </ol>
+            </div>
+        </section>
+        <section id="chapitres" class="content-section chapters">
+            <div class="section-inner">
+                <span class="section-label">// Chapitres</span>
+                <h2 class="section-title">Les arcs en cours</h2>
+                <p>Chaque chapitre regroupe les logs d'un même projet — pour suivre une histoire complète, pas des posts épars.</p>
+                <svg class="signal-divider" viewBox="0 0 400 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M10 45 C 90 45, 150 45, 220 20" stroke="#2f7dff" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M208 12 L226 18 L216 34" stroke="#2f7dff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <rect x="245" y="30" width="10" height="18" rx="1.5" fill="#1c2740"/>
+                    <rect x="262" y="20" width="10" height="28" rx="1.5" fill="#1c2740"/>
+                    <rect x="279" y="8" width="10" height="40" rx="1.5" fill="#2f7dff"/>
+                </svg>
+                <div class="chapter-grid">
+                    <div class="chapter-card">
+                        <span class="chapter-id">CH.0</span>
+                        <div class="chapter-info">
+                            <h3>Genèse</h3>
+                            <p>Le point de départ — pourquoi Developer Insights existe.</p>
+                            <small class="chapter-logs">LOG #0</small>
+                        </div>
+                        <span class="chapter-status status-neutral">Log fondateur</span>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-id">CH.1</span>
+                        <div class="chapter-info">
+                            <h3>Developer Insights (le site)</h3>
+                            <p>Le Journal de bord officiel de Developer Insights.</p>
+                            <small class="chapter-logs">LOG #1 - #9</small>
+                        </div>
+                        <span class="chapter-status status-finished">Terminé</span>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-id">CH.2</span>
+                        <div class="chapter-info">
+                            <h3>Python &amp; Docs</h3>
+                            <p>Apprendre à programmer en Python.</p>
+                            <small class="chapter-logs">Indéterminé</small>
+                        </div>
+                        <span class="chapter-status status-live">En cours</span>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-id">CH.3</span>
+                        <div class="chapter-info">
+                            <h3>À venir</h3>
+                            <p>Le prochain arc n'est pas encore loggé.</p>
+                            <small class="chapter-logs">Indéterminé</small>
+                        </div>
+                        <span class="chapter-status status-soon">Bientôt</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="logs" class="content-section logs">
+            <span class="section-label">// Logs</span>
+            <h2 class="section-title">Journal de bord</h2>
+            <p>Chronologique, brut, sans filtre. Le format que tu connais déjà — mais archivé ici pour de bon.</p>
+            <div class="logs-list">
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #9 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Première fois avec Copilot — Responsive + pagination sans backend</span>
+                    </div>
+                    <h3>Le frontend est un outil, pas une direction</h3>
+                    <div class="log-body">
+                        <p>Première fois que j'utilisais GitHub Copilot. D'habitude je le trouve énervant — toujours à mettre du rouge avant même que j'aie fini de déclarer ma variable. Copilot, lui, est plutôt silencieux. Ça, j'aime bien. Au fond, je ne demande de l'aide à l'IA que sur deux terrains : l'UI, et la robustesse — une fois qu'un truc est déjà fini.</p><br>
+                        <p>Premier chantier : refaire le modèle CSS en classes propres, sans rien casser. Est-ce que j'ai fait confiance au premier coup ? Jamais. Ctrl+Z était prêt avant même de cliquer sur "conserver" — il l'est encore maintenant, d'ailleurs. Je sais lire le CSS et le JS, l'inspiration ne me vient juste pas facilement dans cette langue-là. La preuve : le style des images du LOG #4, c'est moi qui l'ai fait à la main — et je savais qu'il manquait un gap entre les deux avant même de les voir affichées.</p><br>
+                        <p>Deuxième chantier : le responsive tablette, un angle mort que j'avais pas vu venir. Ça m'a appris un truc simple : on peut cibler une audience précise sans jamais oublier le reste du monde.</p><br>
+                        <p>Justement — quand Copilot a proposé d'aller plus loin, jusqu'au grand écran (&gt;1024px), j'ai dit stop. Pas par flemme. Dire non à une IA, c'est facile — sinon je serais éparpillé dans tous les sens. Mon audience est à Kinshasa, sur mobile. Je connais personne capable d'allumer sa télé pour visiter un site statique... à moins de vivre seul. 😅</p><br>
+                        <p>Dernier chantier : la pagination sans backend. Rien de nouveau pour moi côté logique — j'avais déjà fait de la pagination avec Flask. Ici, fallait juste la refaire côté front, sans serveur.</p><br>
+                        <p>La vraie leçon du jour, elle est pas technique : le frontend, c'est un outil, pas une direction. J'ai vu des gens compter des pixels à la main pendant des heures, quand d'autres s'entraînent à réinventer un algorithme pour trouver le plus grand nombre d'une liste — alors qu'une fonction native comme max() fait déjà le travail. Le vrai skill, c'est de savoir où mettre son énergie.</p><br>
+                    </div>
+                    <p class="log-author">— Michaël</p>
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #8 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Le bug qui refusait de mourir</span>
+                    </div>
+                    <h3>Un bug peut traîner parce que personne n'a vérifié le correctif</h3>
+                    <div class="log-body">
+                        <p>Le header cassé sur mobile, je pensais l'avoir réglé. Sauf qu'à 4h du matin, toujours là, identique — logo en haut, menu écrasé en dessous sur deux lignes. Screenshot à l'appui pour être sûr de pas encore me tromper.</p><br>
+                        <p>En reprenant le fichier ligne par ligne, la vraie cause : le correctif discuté plus tôt n'avait jamais été appliqué pour de vrai. L'ancien bloc CSS mobile était resté tel quel, avec flex-direction: column qui forçait le logo et le menu à s'empiler. Un bug qui traîne pas parce qu'il est compliqué, mais parce que personne n'avait vérifié que le correctif était vraiment collé au bon endroit.</p><br>
+                        <p>La vraie correction : garder le header en une seule ligne (flex-direction reste horizontal), et si le menu ne tient pas sur l'écran, le rendre défilable au doigt horizontalement plutôt que de le laisser retourner à la ligne :</p><br>
+                        <p>nav ul {<br>    flex-wrap: nowrap;<br>    overflow-x: auto;<br>}</p><br>
+                        <p>Résultat : header compact, une seule ligne, menu scrollable si besoin. Le genre de bug qui n'a rien de "difficile" techniquement, mais qui apprend une leçon plus importante que le CSS lui-même : vérifier qu'un correctif est vraiment en place avant de le déclarer réglé.</p><br>
+                        <p>Victoire méritée, à 4h du matin, avec un père qui a validé le site avant même que je le sache complètement stable.</p><br>
+                    </div>
+                    <p class="log-author">— Michaël, Developer Insights</p>
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #7 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Le bug que même GitHub Copilot a repéré</span>
+                    </div>
+                    <h3>Je ne peux pas juger un bug que je ne comprends pas</h3>
+                    <div class="log-body">
+                        <p>Petit avertissement de Copilot en éditant mon CSS : backdrop-filter is not supported by Safari. Add '-webkit-backdrop-filter'. Traduction : l'effet de flou derrière mon header (celui qui rend le fond légèrement translucide quand on scroll) ne marchait tout simplement pas sur Safari — donc pas sur iPhone, pas sur Mac. Une bonne partie de mon audience potentielle, invisible pour ce détail.</p><br>
+                        <p>La raison, en simple : certaines propriétés CSS sont sorties depuis des années, mais chaque navigateur les a adoptées à son propre rythme. Pendant longtemps, il fallait écrire une version "spéciale Safari" en plus de la version normale, avec un préfixe -webkit- devant. Le navigateur lit les deux lignes et prend celle qu'il comprend.</p><br>
+                        <p>La correction : deux lignes au lieu d'une.</p><br>
+                        <p>-webkit-backdrop-filter: blur(10px);<br>backdrop-filter: blur(10px);</p><br>
+                        <p>Rien de cassé, juste une ligne ajoutée. Mais ce moment-là m'a clairement rappelé un truc : je peux pas juger un bug que je comprends pas. Sans savoir ce qu'est un préfixe navigateur, j'aurais halluciné une catastrophe pour un ajout de deux lignes sans risque.</p><br>
+                    </div>
+                    <p class="log-author">— Michaël, Developer Insights</p><br>
+                    <img class="log-image" src="images/log7.jpg" alt="Capture d'écran du site officiel de Developer Insights sur Safari, avec le header flou et le menu de navigation en dessous.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #6 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Le responsive, round 1 : quand le menu bouffe l'écran</span>
+                    </div>
+                    <h3>Le responsive n'est pas une option qu'on coche à la fin</h3>
+                    <div class="log-body">
+                        <p>Premier vrai test mobile du site, et first hit : mon header (le logo + le menu en haut) passait en deux étages sur téléphone. Logo tout en haut, menu collé en dessous, centré, moche. Résultat : sur un écran déjà petit, le header prenait le tiers de la place avant même d'arriver au contenu.</p><br>
+                        <p>Deuxième souci découvert au même moment : quand je cliquais sur un lien du menu (genre "Manifeste"), la page scrollait bien jusqu'à la section — mais le titre atterrissait pile caché sous le header, qui reste fixe en haut (sticky) même quand on scroll. Le lien "marchait" techniquement, mais visuellement c'était inutilisable.</p><br>
+                        <p>La solution pour le deuxième bug tient en une ligne de CSS : scroll-margin-top. Ça dit au navigateur "arrête-toi X pixels avant la cible", pile la hauteur du header. Simple une fois qu'on sait que ce problème a un nom.</p><br>
+                        <p>Troisième chose réparée dans la foulée : les boutons Facebook/WhatsApp du footer qui se retrouvaient tassés l'un contre l'autre sur petit écran. Solution : les empiler en colonne au lieu de les garder côte à côte quand l'espace manque.</p><br>
+                        <p>Trois bugs, une seule cause commune : du CSS pensé pour grand écran, jamais vraiment testé sur petit écran. La leçon : le responsive c'est pas une option qu'on coche à la fin, c'est un test qu'on fait à chaque étape.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël, Developer Insights</p><br>
+                    <img class="log-image log-image-tall" src="images/log6.jpg" alt="Capture d'écran du site officiel de Developer Insights sur mobile, avec le logo en haut et le menu en dessous sur deux lignes.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #5 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Mon premier déploiement, ou l'art de se débrouiller sans tout comprendre</span>
+                    </div>
+                    <h3>Un raccourci qui fonctionne aujourd'hui se paie plus tard</h3>
+                    <div class="log-body">
+                        <p>Petite confession : mon tout premier push sur GitHub, je l'ai fait sur une branche appelée master. Pas main, celle que tout le monde utilise aujourd'hui. Pourquoi ? Parce que c'est le nom par défaut dans VS Code, et que je n'avais aucune idée qu'il fallait s'en soucier.</p><br>
+                        <p>Résultat : je bloquais sur comment gérer cette histoire de branches. Alors j'ai fait ce que beaucoup de devs débutants font sans le dire — j'ai contourné le problème. Direct sur l'interface web de GitHub, bouton "Upload files", je glisse mon index.html, je commit, et voilà. Le site est en ligne.</p><br>
+                        <p>Ça a marché. Le site tourne, l'URL est propre (bongondamichael.github.io), tout fonctionne. Mais ce raccourci a un coût que je découvre maintenant : pas de git clone en local, donc pas de flux normal pour modifier le site plus tard. Chaque petit changement voudrait dire re-télécharger le fichier, l'éditer, et re-uploader à la main. Ça marche, mais ça ne scale pas.</p><br>
+                        <p>La leçon, et c'est celle-là qui compte : un raccourci qui fonctionne aujourd'hui n'est pas gratuit. Il se paie plus tard, en friction. Ce n'est pas grave d'avoir bricolé pour lancer vite — c'est même souvent la bonne décision au bon moment. Mais il faut savoir revenir dessus une fois que le bricolage commence à coûter plus cher que la solution propre.</p><br>
+                        <p>Ce que je fais maintenant : je clone le repo en local pour retrouver un vrai flux git add / commit / push. Plus besoin de repasser par l'upload web à chaque modification.</p><br>
+                        <p>Prochain log : on attaque enfin le CSS — comment un logo devient une palette, une police, et quelques lignes de code qui font tenir tout le site debout.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël, Developer Insights</p><br>
+                    <img class="log-image" src="images/log5.png" alt="Capture d'écran d'une erreur de GitHub indiquant le rejet d'un push sur la branche main.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #4 — Developer Insights (le site)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Le CSS, ou comment faire parler un logo</span>
+                    </div>
+                    <h3>Le CSS n'est pas "rendre joli après coup"</h3>
+                    <div class="log-body">
+                        <p>J'avais mon logo. J'avais mon HTML tout nu, sans une seule couleur. Et je me suis posé la question que je me pose jamais assez tôt : c'est quoi le logo qui essaie de me dire, en fait ?</p><br>
+                        <p>Deux chevrons de code — &lt; et &gt; — avec une flèche qui monte à travers des barres de croissance. Traduction simple : le code comme moteur de progression. Pas juste "je sais coder", mais "je construis un truc qui grandit". Ça collait exactement à l'esprit du manifeste que j'avais déjà écrit avant même de voir le logo final. Coïncidence ? Non, juste la preuve que le fond et la forme se rejoignent quand c'est cohérent depuis le début.</p><br>
+                        <p>À partir de là, j'ai extrait une palette de 5 couleurs seulement : un fond quasi noir avec une pointe de bleu nuit, et un seul bleu accent — celui du logo. Pas de dégradé arc-en-ciel, pas de deuxième couleur d'appoint. Une seule couleur à défendre, ça oblige à être discipliné. Le twist technique du jour, celui qui m'a fait sourire : au lieu de mettre le logo en image, je l'ai transformé en masque CSS. Concrètement — le logo devient une forme "poinçon", et le navigateur verse la couleur que je veux à travers ce poinçon. Résultat : le jour où je change mon bleu, le logo change avec, automatiquement, sans toucher un seul fichier image. Le style ne décore plus le contenu — il en fait partie.</p><br>
+                        <p>Deux autres trucs découverts en creusant : — la numérotation de mon manifeste (01, 02, 03...) n'existe nulle part dans mon HTML. C'est le CSS qui compte tout seul. — les petites fenêtres "terminal" pour mes chapitres, avec les 3 points en haut à gauche ? Zéro élément ajouté dans le code. Une seule ligne de style qui empile trois points en triangle.</p><br>
+                        <p>La leçon du jour : le CSS c'est pas "rendre joli après coup". C'est traduire une intention en règles. Mon logo disait "progression mesurable" — mon CSS devait le prouver, pas juste l'illustrer. Capture d'écran de la palette + du site 👇 Le prochain log : je branche tout ça sur GitHub Pages. On verra si ça tient debout en vrai. Le CSS n'a jamais été si amusant à faire qu'avec Claude.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël, Developer Insights</p><br>
+                    <img class="log-image" src="images/log4palette.png" alt="palette de couleurs du site officiel de Developer Insights, avec le bleu du logo et le bleu nuit du fond."><br>
+                    <img class="log-image" src="images/log4site.png" alt="photo du site officiel de Developer Insights, avec le logo en haut à gauche et les 5 clauses du manifeste en liste numérotée.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #3 — J'ai recodé le HTML à la main (et c'était pas fun 😅)</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Retour à la pratique — Coder sans IA</span>
+                    </div>
+                    <h3>Ce que j'ai retenu : le HTML qui "marche" n'est pas le HTML qui a du sens</h3>
+                    <div class="log-body">
+                        <p>Après l'exercice du log #2 — deviner la structure d'un site sans écrire une ligne — je me suis senti prêt à passer à l'action : reprendre tout le HTML du site officiel, moi-même, sans aide.</p><br>
+                        <p>Première tentative : catastrophe polie. Des divs partout, un h1 collé sur mon logo (alors qu'un h1 c'est censé être LE titre principal de toute la page), et des titres de section planqués dans des span au lieu de vrais h2. Bref, du code qui marche visuellement mais qui ne veut rien dire structurellement.</p><br>
+                        <p>Le pire bug, sournois celui-là : j'avais écrit id="#manifeste" avec le dièse dans l'id lui-même. Sauf que le # c'est censé être utilisé seulement dans le lien qui pointe vers l'élément, pas dans l'id. Résultat, mon menu de navigation ne menait nulle part. Un caractère, et tout casse.</p><br>
+                        <p>Deuxième tentative, plus propre : header et nav séparés, un vrai h1 sur la phrase du manifeste, des id sans dièse, et mes 5 clauses du manifeste transformées en vraie liste ol/li parce que — spoiler — le choix de la balise ne limite jamais le design en CSS, ça change juste le sens que ça donne à la page.</p><br>
+                        <p>Ce que je retiens : le HTML "qui marche" et le HTML "qui a du sens" c'est pas la même chose. Le premier trompe personne à part moi.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël</p><br>
+                    <img class="log-image" src="images/log3.jpg" alt="Capture de la première version du site officiel de Developer Insights, avec le texte '// Manifeste' dans un span au lieu d'un titre de section.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #2 — J'ai appris le HTML sans écrire une seule ligne</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Expérience — Apprendre sans taper</span>
+                    </div>
+                    <h3>Peut-on apprendre le HTML sans écrire une ligne ?</h3>
+                    <div class="log-body">
+                        <p>Petite expérience bizarre cette semaine : est-ce qu'on peut apprendre les bases du HTML sans coder du tout ? Réponse courte : en partie, oui.</p><br>
+                        <p>Le principe était simple. On me montrait un bout de HTML tout fait, et je devais deviner à voix haute ce que chaque balise faisait et pourquoi elle était là, avant de vérifier.</p><br>
+                        <p>Exemple : un article de recette de cuisine. Pourquoi article et pas div ? Parce que ce bloc a du sens tout seul, détaché du reste — on pourrait le partager isolément et ça resterait compréhensible. Pourquoi h2 et pas h1 ? Parce que h1 est réservé au titre principal de toute la page, un seul par page.</p><br>
+                        <p>Deuxième round : un header avec une nav, une image avec un attribut alt. Là j'ai appris un truc que je savais à moitié — alt sert à décrire l'image pour les lecteurs d'écran ET comme texte de secours si l'image ne charge pas.</p><br>
+                        <p>Troisième round : un formulaire avec un label lié à un input. Et là, découverte : quand label et input sont bien reliés, cliquer sur le texte du label active directement le champ. Sur mobile, où viser un petit champ à la main est une galère, ce détail change tout.</p><br>
+                        <p>Ce que ça m'a appris sur moi-même : je reconnais une bonne structure quand je la vois, bien avant de savoir la produire seul. C'est déjà une étape — la suivante, c'est transformer ce réflexe en automatisme quand c'est moi qui pars d'une page blanche.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël</p><br>
+                    <img class="log-image" src="images/log2.jpeg" alt="Exemple du code d'un article de recette de cuisine">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #1 — Le jour où j'ai chopé Claude en flagrant délit 😅</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Anecdote et le vrai sujet</span>
+                    </div>
+                    <h3>Le vrai sujet : pourquoi les bases comptent encore en 2026</h3>
+                    <div class="log-body">
+                        <p>Petite anecdote avant le vrai sujet. Je suis en train de refaire le HTML du site officiel à la main — no AI, juste moi et mes balises. Je renvoie mon fichier à Claude pour review, il me corrige (à raison), et il me sort une règle du genre : un span ne remplace jamais un titre de section. Sauf que... son propre fichier avait "// Manifeste" dans un span. 👀 Je lui fais remarquer. Et honnêtement, au lieu de sortir une excuse, il a juste dit "bon point, j'aurais dû faire autrement." Pas de "mais en fait techniquement...". Juste une reconnaissance directe.</p><br>
+                        <p>Ça m'a marqué parce que ça résume où on en est en 2026 : l'IA peut te générer un site entier en 30 secondes, mais si tu connais pas les bases, tu peux même pas repérer quand elle se plante. Moi je l'ai chopé parce que je venais littéralement d'apprendre la règle deux messages plus tôt.</p><br>
+                        <p>Soyons honnêtes, en 2026, coder tout le HTML et le CSS à la main sur un petit projet perso, c'est de moins en moins réaliste. L'IA le fait plus vite, souvent correctement. Je le vis au quotidien. Mais les bases restent non-négociables. Pas pour le plaisir de souffrir un peu en apprenant, mais parce que :</p><br>
+                        <ul>
+                            <li>Tu peux pas juger un code que tu comprends pas</li>
+                            <li>L'IA optimise pour "ça marche", pas pour "c'est propre", sans base tu le vois jamais</li>
+                            <li>Le jour où tu dois déboguer ou comprendre ce qui se passe sous le capot, la vitesse de l'IA te sauve plus</li>
+                        </ul>
+                        <p>Le vrai skill en 2026, c'est pas "je sais taper chaque ligne à la main". C'est "je sais juger chaque ligne qu'on me donne." La suite : on continue à documenter chaque étape, un log à la fois.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël</p><br>
+                    <img class="log-image" src="images/log1.jpg" alt="Capture de la première version du site officiel de Developer Insights, avec le texte '// Manifeste' dans un span au lieu d'un titre de section.">
+                </article>
+                <article class="log-entry">
+                    <div class="log-meta">
+                        <span>LOG #0</span>
+                        <span>Kinshasa, RDC</span>
+                        <span>Chapitre 0 — Genèse</span>
+                    </div>
+                    <h3>Pourquoi ce journal existe</h3>
+                    <div class="log-body">
+                        <p>J'ai grandi avec l'idée qu'il fallait choisir : médecin ou artiste. Aucun des deux n'a collé — pas parce que c'était mauvais, mais parce que ce n'était pas <em>le</em> truc.</p><br>
+                        <p>Le code, lui, a collé. Pas comme une compétence à cocher sur un CV, mais comme un langage pour construire des choses qui n'existaient pas encore.</p><br>
+                        <p>Aujourd'hui, je suis étudiant en génie logiciel à Kinshasa, et je construis en continu : Developer Insights (le site), Developer Insights (le blog), et d'autres projets qui ne verront peut-être jamais le jour — tous logués ici, sans filtre.</p><br>
+                        <p>Developer Insights n'est pas une vitrine. C'est un journal de bord. Je préfère montrer le processus — les bugs, les migrations ratées, les décisions qu'on regrette trois semaines plus tard — plutôt qu'un portfolio poli qui cache tout le reste.</p><br>
+                        <p>Pourquoi ? Parce que je n'ai jamais vu quelqu'un qui construit depuis Kinshasa raconter ça en direct. Les success stories africaines qu'on nous montre arrivent toujours finies, jamais en cours. Je veux logger le <em>en cours</em>.</p><br>
+                        <p>Ce log #0, c'est le point de départ. Tout ce qui suit — chapitres, logs, victoires, abandons — part d'ici.</p><br>
+                    </div>
+                    <p class="moi log-author">— Michaël</p>
+                </article>
+            </div>
+            <div class="pagination-controls" aria-label="Pagination des logs">
+                <button class="pagination-button prev" type="button" disabled>Précédent</button>
+                <div class="pagination-pages" aria-live="polite"></div>
+                <button class="pagination-button next" type="button">Suivant</button>
+            </div>
+        </section>
+    </main>
+    <script src="static/script.js"></script>
+    <footer class="site-footer">
+        <svg class="signal-divider" viewBox="0 0 400 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M10 45 C 90 45, 150 45, 220 20" stroke="#2f7dff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M208 12 L226 18 L216 34" stroke="#2f7dff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <rect x="245" y="30" width="10" height="18" rx="1.5" fill="#1c2740"/>
+            <rect x="262" y="20" width="10" height="28" rx="1.5" fill="#1c2740"/>
+            <rect x="279" y="8" width="10" height="40" rx="1.5" fill="#2f7dff"/>
+        </svg>
+        <h3>Suis la suite en direct</h3>
+        <p>Nouveaux logs, chapitres et coulisses — sur la page Facebook et la chaîne WhatsApp.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1BnnER4h43/" class="social-link">Suivre sur Facebook</a>
+            <a href="https://whatsapp.com/channel/0029Vb8WEbV0wajo8AOUm30p" class="social-link">Rejoindre le WhatsApp</a>
+        </div>
+        <p class="footer-note">&copy; Developer Insights — build in public, depuis Kinshasa.</p>
+    </footer>
+</body>
+</html>
